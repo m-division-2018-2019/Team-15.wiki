@@ -11,6 +11,7 @@
 |5.|Resistor 4.75k ohm|
 |6.|Jumper wires (generic)|
 |7.|Resistor 1k ohm|
+|8.|Battery|
 #  Mechanism/working principle of the component
 ### 1. SparkFun APDS-9960
 
@@ -52,14 +53,18 @@ Jumper wires are used to connect various components in the product.
 
 ![](https://www.kitronik.co.uk/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/c/4/c4110_large_jumper_wires_20cm_m-m_pack_10.jpg)
 
-### 7. cardboard sheet/fiber sheet
+### 7.Battery
+
+It provides the specific energy where all components are powered
+
+### 8. cardboard sheet/fiber sheet
 
 cardboard sheet/fiber sheet are used to create the body of the product so that we can get  proper frame  or dimension and to make the door of the locker.
 
-### 8. Nuts and Bolts 
+### 9. Nuts and Bolts 
 
 Nuts and Bolts are acts as LINKERS, hence we use them to join links of the system.
 
-### 9. Latch
+### 10. Latch
 
  This piece of metal extends from the door into the frame and holds it closed.
