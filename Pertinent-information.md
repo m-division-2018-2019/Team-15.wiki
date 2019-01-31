@@ -1,3 +1,14 @@
+![](https://pbs.twimg.com/media/CEvKZ8CUsAAj3Ll.jpg)
+# Engineering Exploration Course Project
+## Team number 15
+### Team members:
+  1. Bhavesh Parihar
+  2. Tanay Navali
+  3. Sonali Kabadi
+  4. Komal Soni
+### Need Statement:
+ Every human being has a common problem of forgetting things. One of them is forgetting keys and passwords. When the locker is locked and people forget where the keys are kept or when people forget the passwords of the locker, they fall in terrible problem.So we are here to present a Gesture Controlled Lock where the device identifies the gesture made and it unlocks.
+This technology even helps physically challenged people too.
 # Gesture Controlled Lock
 ## Introduction to Gesture Controlled Lock
 ### Existing solution 
