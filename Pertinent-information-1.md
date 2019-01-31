@@ -12,6 +12,10 @@
 Gesture Based Robotics , deals with robots which involve human-machine interaction - where a robot is controlled through hand movements sensed by an accelerometer.
      The workshop helps participants understand the concepts and applications of an accelerometer sensor, microcontrollers and other electronic components used in Robotics. It includes practical training on building robots based on gesture recognition technology
 # Examples for gesture controlled robotics 
+### 1.Gesture-Controlled Lock
+### 2.Gesture-Controlled car
+### 3.Gesture Control Robot
+### 4.Gesture-Controlled arm
 # 1.Gesture-Controlled Lock
 ## Introduction to Gesture Controlled Lock
 ### Existing solution 
