@@ -43,7 +43,9 @@ Arduino Uno/Genuino UNO:- is a microcontroller board based on the ATmega328P (da
 
 
 ![](https://hackster.imgix.net/uploads/image/file/160542/A000066_iso_both.jpg?auto=compress%2Cformat&w=400&h=300&fit=max)
+
 fig.2 Arduino Uno Genuino Uno
+
 
 ### 3. RGB Diffused Common Cathode.
 
@@ -67,14 +69,18 @@ fig.4 Adatruit Standard LCD -16x2
 It is a device used to restict the flow of current.
 
  ![](https://media.digikey.com/Renders/Yageo%20Renders/MFR-25FBF52-4K75.jpg)
+
 fig.5 Resistor
+
 
 ### 6. Jumper wires (generic)
 
 Jumper wires are used to connect various components in the product. 
 
 ![](https://www.kitronik.co.uk/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/c/4/c4110_large_jumper_wires_20cm_m-m_pack_10.jpg)
+
 fig.6 Jumper wires
+
 
 ### 7.Battery
 
