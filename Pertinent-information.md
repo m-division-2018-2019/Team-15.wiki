@@ -12,6 +12,10 @@ This technology even helps physically challenged people too.
 # Gesture Controlled Lock
 ## Introduction to Gesture Controlled Lock
 ### Existing solution 
+  1. Gesture Controlled Lock
+  2. Fingerprint Door Lock based on FPM10A
+  3. Smart BT Door Lock.
+
 ### Components Used
 |sl.no|components used|Mechanical|
 |---|---|---|
