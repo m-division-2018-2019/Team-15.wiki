@@ -97,3 +97,17 @@ Nuts and Bolts are acts as LINKERS, hence we use them to join links of the syste
 ### 10. Latch
 
  This piece of metal extends from the door into the frame and holds it closed.
+
+## References
+
+fig.1 https://cdn.sparkfun.com//assets/parts/9/6/0/3/12787-01.jpg
+
+fig.2 https://hackster.imgix.net/uploads/image/file/160542/A000066_iso_both.jpg?auto=compress%2Cformat&w=400&h=300&fit=max
+
+fig.3 http://site.gravitech.us/Components/LEDs/LED-10MM-RGB-CC_2.jp
+
+fig.4 https://cdn.shopify.com/s/files/1/0176/3274/products/181-04_1024x1024.jpg?v=1542675277
+
+fig.5 https://media.digikey.com/Renders/Yageo%20Renders/MFR-25FBF52-4K75.jpg
+
+fig.6 https://www.kitronik.co.uk/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/c/4/c4110_large_jumper_wires_20cm_m-m_pack_10.jpg
