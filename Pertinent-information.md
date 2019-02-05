@@ -111,3 +111,59 @@ fig.4 https://cdn.shopify.com/s/files/1/0176/3274/products/181-04_1024x1024.jpg?
 fig.5 https://media.digikey.com/Renders/Yageo%20Renders/MFR-25FBF52-4K75.jpg
 
 fig.6 https://www.kitronik.co.uk/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/c/4/c4110_large_jumper_wires_20cm_m-m_pack_10.jpg
+ # Problem Defination
+|sl.no|Questions such as|This question helps to desing to|
+|-----|------------|---------------------------------|
+|1|What kind of display you need when the password is correct?|     |
+|2|Do you need the door to be opened as soon it gets unlocked?|      |
+|3|Do you need battery backup?|  client's objectives |  
+|4|How much space is available for product installation?|  |
+|5|Is this for commercial or domestic use ?|   |
+|6|what is the budget available?|Identification of constraints  |
+|7|where you need the product to be installed?
+ |  |(on the door,inside the door, within the door )| |
+|8|Do you need sound indication for wrong password?| |
+|9|  |Functions|
+|10|what you want the product to do when the password is incorrect?|  |
+|11|what indication you need when the password is correct or incorrect?|  |
+
+### Client's objectives 
+|sl.no|Objectives|
+
+|1|Display|
+|2|Automatic opening of the door|
+|3|Battery backup|
+|4|Small size|
+
+### Prioritizing of design objectives
+|objectives|Display|Automatic opening of the door|Battery backup|Small size|Total|
+|-------------|--------|------------|--------------|------------|--------------|
+|Display|    **  |    1      |     1       |      1       |3|
+|Automatic opening of the door|     0   | **  |  0  |  0 |0|
+|Battery backup|    0  |    1      |     **      |     0           |1|
+|Small size|     0   |     1   |       1         |    **     |2|
+
+### Rank of objectives in order of decreasing value of importance 
+     1. Display 
+     2. The product should be as small as possible.
+     3. The product with a battery backup.
+     4. The door opens automatically when the password is correct.
+
+## Based on the information gathered through interaction with client, initial survey and completing 1.1 the problem definition is formulated as follows
+### Problem definition version 1.1
+        The gesture controlled lock is the device with display screen and is small in size(less space consumption).
+        It has battery backup and the door opens automatically when the password is correct.
+## Identification of constraints
+     1.The product is for commercial use.
+     2.The product is build within 
+     3.Installation of the device on the door.
+
+### Problem definition version 1.2
+       The gesture controlled lock is the device with display screen and is small in size(less space consumption).
+        It has battery backup and the door opens automatically when the password is correct.It is for commercial use  biuld within        which is installed on the door.
+
+### Problem definition version 1.3
+         The gesture controlled lock is the device with display screen and is small in size(less space consumption).
+        It has battery backup and the door opens automatically when the password is correct.It is for commercial use  biuld within        which is installed on the door.The device gives indication on the screen for correct anf incorrect passwords and sounds for incorrect password and door opens automatically for correct password.
+
+
