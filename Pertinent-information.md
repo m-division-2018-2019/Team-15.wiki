@@ -129,7 +129,7 @@ fig.6 https://www.kitronik.co.uk/media/catalog/product/cache/1/image/9df78eab335
 
 ### Client's objectives 
 |sl.no|Objectives|
-
+|-----|----|
 |1|Display|
 |2|Automatic opening of the door|
 |3|Battery backup|
