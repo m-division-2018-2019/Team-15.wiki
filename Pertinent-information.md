@@ -114,18 +114,18 @@ fig.6 https://www.kitronik.co.uk/media/catalog/product/cache/1/image/9df78eab335
  # Problem Defination
 |sl.no|Questions such as|This question helps to desing to|
 |-----|------------|---------------------------------|
-|1|What kind of display you need when the password is correct?|  The text which has to be displayed on the screen    |
-|2|Do you need the door to be opened as soon it gets unlocked?|  Motorhinged door     |
+|1|What kind of display you need when the password is correct?|    |
+|2|Do you need the door to be opened as soon it gets unlocked?|     |
 |3|Do you need battery backup?|  client's objectives |  
-|4|How much space is available for product installation?| Size of the product |
-|5|Is this for commercial or domestic use ?| Durability  |
+|4|How much space is available for product installation?| |
+|5|Is this for commercial or domestic use ?|   |
 |6|what is the budget available?|Identification of constraints  |
 |7|where you need the product to be installed?
  |  |(on the door,inside the door, within the door )| |
-|8|Do you need sound indication for wrong password?| Need of speaker |
+|8|Do you need sound indication for wrong password?|  |
 |9|  |Functions|
-|10|what you want the product to do when the password is incorrect?| Action of the product |
-|11|what indication you need when the password is correct or incorrect?| Display text, light indication |
+|10|what you want the product to do when the password is incorrect?|  |
+|11|what indication you need when the password is correct or incorrect?|  |
 
 ### Client's objectives 
 |sl.no|Objectives|
