@@ -156,14 +156,14 @@ fig.6 https://www.kitronik.co.uk/media/catalog/product/cache/1/image/9df78eab335
         It has power backup and the door opens automatically when the password is correct.
 ## Identification of constraints
      1.The product allows certain number of attempts.
-     2.The product is build within 
+     2.The product is build within Rs.6000/-
      3.Installation of the device on the door.
 
 ### Problem definition version 1.2
        The gesture controlled lock is the device linked with the mobile to get all the notifications and is small in size(less space consumption).
-        It has power backup and the door opens automatically when the password is correct.It is for commercial use  build within which is installed on the door.
+        It has power backup and the door opens automatically when the password is correct.It is for commercial use  build within rs.6000/- which is installed on the door.
 
 ### Problem definition version 1.3
          The gesture controlled lock is the device linked with the mobile to get all the notificationsn and is small in size(less space consumption).
-        It has power backup and the door opens automatically when the password is correct.It is for commercial use  biuld within        which is installed on the door.The mobile gets notification of all the activities performed by the device and it stops recieving gesture if the user enters wrong password(gesture) for certain number of times.
+        It has power backup and the door opens automatically when the password is correct.It is for commercial use  biuld within rs.6000/- which is installed on the door.The mobile gets notification of all the activities performed by the device and it stops recieving gesture if the user enters wrong password(gesture) for certain number of times.
 
