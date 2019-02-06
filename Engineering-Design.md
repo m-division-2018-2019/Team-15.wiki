@@ -14,7 +14,7 @@
 |9|After the maximum attempts, do you need the device not to receive any gesture?|Functions|
 |10|Do you need notifications in your cell for every activity performed by the product?|  |
 |11|If the device isn't receiving the gesture properly,do you want to unlock through the app installed in the mobile?|  |
-|12|
+|12|Do you prefer Bluetooth or Wi-Fi connection for connectivity?|   |
 
 ### Client's objectives 
 |sl.no|Objectives|
