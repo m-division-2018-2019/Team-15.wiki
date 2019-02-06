@@ -1,4 +1,4 @@
- [](https://pbs.twimg.com/media/CEvKZ8CUsAAj3Ll.jpg)
+ 
 # Problem Defination
 |sl.no|Questions such as|This question helps to desing to|
 |-----|------------|---------------------------------|
@@ -13,7 +13,7 @@
 |8|How many maximum attempts will user gets to enter the password? |  |
 |9|After the maximum attempts, do you need the device not to receive any gesture?|Functions|
 |10|Do you need notifications in your cell for every activity performed by the product?|  |
-|11||  |
+|11|If the device isn't receiving the gesture properly,do you want to unlock through the app installed in the mobile?|  |
 |12|
 
 ### Client's objectives 
