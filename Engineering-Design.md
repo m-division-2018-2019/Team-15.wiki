@@ -53,5 +53,5 @@
 
 ### Problem definition version 1.3
          The gesture controlled lock is the device linked with the mobile to get all the notifications and is small in size(less space consumption).
-        It has power backup and the door opens automatically when the password is correct. It is for commercial use  build within rs.6000/- which is installed on the door.The mobile gets notification of all the activities performed by the device and it stops receiving gesture if the user enters wrong password(gesture) for certain number of times.
+        It has power backup and the door opens automatically when the password is correct. It is for commercial use  build within rs.6000/- which is installed on the door.The mobile gets notification of all the activities performed by the device and it stops receiving gesture if the user enters wrong password(gesture) for certain number of times.If the device is not working properly then we can unlock through the app installed in the mobile.
 
