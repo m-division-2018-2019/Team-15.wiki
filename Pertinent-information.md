@@ -22,7 +22,6 @@ This technology even helps physically challenged people too.
 |1.|SparkFun APDS-9960|cardboard sheet/fiber sheet|
 |2.|Arduino UNO & Genuino UNO|Nuts and Bolts|
 |3.|RGB Diffused Common Cathode|Latch|
-
 |4.|Resistor 4.75k ohm|
 |5.|Jumper wires (generic)|
 |6.|Resistor 1k ohm|
