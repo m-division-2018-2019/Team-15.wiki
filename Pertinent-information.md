@@ -22,11 +22,11 @@ This technology even helps physically challenged people too.
 |1.|SparkFun APDS-9960|cardboard sheet/fiber sheet|
 |2.|Arduino UNO & Genuino UNO|Nuts and Bolts|
 |3.|RGB Diffused Common Cathode|Latch|
-|4.|Adafruit Standard LCD - 16x2 White on Blue|
-|5.|Resistor 4.75k ohm|
-|6.|Jumper wires (generic)|
-|7.|Resistor 1k ohm|
-|8.|Battery|
+
+|4.|Resistor 4.75k ohm|
+|5.|Jumper wires (generic)|
+|6.|Resistor 1k ohm|
+|7.|Battery|
 #  Mechanism/working principle of the component
 ### 1. SparkFun APDS-9960
 
@@ -56,12 +56,6 @@ These 5mm units have four pins - Cathode is the longest pin. One for each color 
 ![](http://site.gravitech.us/Components/LEDs/LED-10MM-RGB-CC_2.jpg)
 fig.3 RGB Diffused Common Cathode
 
-### 4. Adafruit Standard LCD - 16x2 White on Blue.
-
-It is the LCD display screen in which the text appears and it specifies the instruction which the user has to follow 
-
-![](https://cdn.shopify.com/s/files/1/0176/3274/products/181-04_1024x1024.jpg?v=1542675277)
-fig.4 Adatruit Standard LCD -16x2 
 
 
 ### 5.Resistors
