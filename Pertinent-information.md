@@ -8,7 +8,7 @@
   4. Komal Soni
 ## Introduction
   The technology is growing very vast such that human beings want to make things much easy and become lazy. One such technology is gestured controlled robotics. It is a kind of robot which senses the gestures and does the work allotted to it ,such that moment of car by the moment of hand through transmitting device and many more.
-     here is our project that senses the gesture made and unlocks the lock.
+     Here is our project that senses the gesture made and unlocks the lock.
 
 ### Need Statement:
  Every human being has a common problem of forgetting things. One of them is forgetting keys and passwords. When the locker is locked and people forget where the keys are kept or when people forget the passwords of the locker, they fall in terrible problem.So we are here to present a Gesture Controlled Lock where the device identifies the gesture made and it unlocks.
