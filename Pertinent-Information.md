@@ -14,7 +14,6 @@
  Every human being has a common problem of forgetting things. One of them is forgetting keys and passwords. When the locker is locked and people forget where the keys are kept or when people forget the passwords of the locker, they fall in terrible problem.So we are here to present a Gesture Controlled Lock where the device identifies the gesture made and it unlocks.
 This technology even helps physically challenged people too.
 # Gesture Controlled Lock
-## Introduction to Gesture Controlled Lock
 ### Existing solution 
   1. Gesture Controlled Lock
   2. Fingerprint Door Lock based on FPM10A
