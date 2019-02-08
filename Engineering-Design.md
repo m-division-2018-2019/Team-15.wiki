@@ -34,13 +34,15 @@
 |Power backup|    0  |    1      |     **      |     0           |1|
 |Small size|     0   |     1   |       1         |    **     |2|
 
-### Rank of objectives in order of decreasing value of importance 
+### Rank of objectives in order of decreasing value of importance
+ 
      1. App operation is required to track the activities of the device.
      2. The product should be 15cm X 15cm X 12cm
      3. The product with a power backup.
      4. The lock opens automatically when the password is correct.
 
 ## Based on the information gathered through interaction with client, initial survey and completing 1.1 the problem definition is formulated as follows
+
 ### Problem definition version 1.1
 
   The gesture controlled lock  is designed in such a way that 
@@ -50,6 +52,7 @@
   when the password is correct.
 
 ## Identification of constraints
+
      1.The product allows only three attempts.
      2.The product is build within Rs.6000/-
      3.Installation of the device on the door/locker.
