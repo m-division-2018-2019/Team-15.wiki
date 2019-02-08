@@ -3,7 +3,7 @@
 |sl.no|Questions such as|This question helps to design to|
 |-----|------------|---------------------------------|
 |1|Do you want the device to be linked with the mobile?|client's objectives   |
-|2|do you want it to perform's the task assigned when the password is correct|     |
+|2|Do you want it to perform's the task assigned when the password is correct|     |
 |3|Do you need power backup?|   |  
 |4|How much space is available for product installation?| |
 |5|Is this for commercial or domestic use ?| constraints  |
@@ -16,16 +16,18 @@
 |11|If the device reaches the maximum attempts ,do you want it to unlock through the app installed in the mobile?|  |
 |12|Do you prefer Bluetooth or Wi-Fi connection for connectivity?|   |
 |13|Do you  want to stop the device complete, Using the app ||
+|14|do you want a feature to change the gesture (password) using app ||
+
 ### Client's objectives 
 |sl.no|Objectives|
 |-----|----|
 |1|App operated|
 |2|Automatic opening/closing of the lock|
-|3|power backup|
+|3|Power backup|
 |4|Small size|
 
 ### Prioritizing of design objectives
-|objectives|App operated|Automatic opening/closing of the lock|Power backup|Small size|Total|
+|Objectives|App operated|Automatic opening/closing of the lock|Power backup|Small size|Total|
 |-------------|--------|------------|--------------|------------|--------------|
 |App operated|    **  |    1      |     1       |      1       |3|
 |Automatic opening/closing of the lock|     0   | **  |  0  |  0 |0|
@@ -67,7 +69,7 @@
   3.The device allows only three attempts to the user to make gesture.
   4.If all the 3 gestures performed are wrong, the device stops receiving the gestures.
   5.Owner has a feature to stop the device receiving the gestures.
-
+  6.Owner has a feature to change the gesture. 
 ### Problem definition version 1.3
 
     The gesture controlled lock is the device linked with the mobile to get all the notifications 
