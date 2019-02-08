@@ -43,10 +43,11 @@
 ## Based on the information gathered through interaction with client, initial survey and completing 1.1 the problem definition is formulated as follows
 ### Problem definition version 1.1
 
-  The gesture controlled lock is linked with the mobile to get all the notifications
-  and is small in size(less space consumption).
-
-   It has power backup and the door opens automatically when the password is correct.
+  The gesture controlled lock  is designed in such a way that 
+  it is linked with the mobile to get all the notifications.
+  The design of the product is compact.   
+  It has power backup,the door opens automatically
+  when the password is correct.
 
 ## Identification of constraints
      1.The product allows only three attempts.
@@ -56,11 +57,13 @@
     
 ### Problem definition version 1.2
 
-   The gesture controlled lock is the device linked with the mobile to get all the notifications
-   and is small in size(less space consumption).
-
-    It has power backup and the door/locker opens automatically when the password is correct.
-    It is for commercial use  build within rs.6000/- which is installed on the door.
+  The gesture controlled lock  is designed in such a way that 
+  it is linked with the mobile to get all the notifications.
+  The design of the product is compact.   
+  It has power backup,the door opens automatically
+  when the password is correct.
+  The dimensions of the product will be   15cm X 15cm x 12cm(compact)
+  It is for commercial/domestic  use  build within rs.6000/- which is installed on the door.
 
 ## Functions
 
@@ -77,11 +80,14 @@
   6.Owner has a feature to change the gesture. 
 ### Problem definition version 1.3
 
-    The gesture controlled lock is the device linked with the mobile to get all the notifications 
-    and is small in size(less space consumption).
-
-     It has power backup and the door/locker opens automatically when the password is correct. It is for commercial use  
-     build within rs.6000/- which is installed on the door.The mobile gets notification of all the activities performed by 
-     the device and it stops receiving gesture if the user enters wrong password(gesture) for certain number of times.If 
-     the device is not working properly then we can unlock through the app installed in the mobile.
-
+     The gesture controlled lock  is designed in such a way that 
+  it is linked with the mobile to get all the notifications.
+  The design of the product is compact.   
+  It has power backup,the door opens automatically
+  when the password is correct.
+  The dimensions of the product will be   15cm X 15cm x 12cm(compact)
+  It is for commercial/domestic  use  build within rs.6000/- which is installed on the door.
+  The mobile gets notification of all the activities performed by 
+  the device and it stops receiving gesture if the user enters wrong password(gesture) for 3 trials.
+  If the device is not working properly then we can unlock through the app installed in the mobile.
+  Owner has a feature to stop the device receiving the gesture ,and also gesture can be changed.
