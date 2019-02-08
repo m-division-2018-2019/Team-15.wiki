@@ -80,7 +80,7 @@
   6.Owner has a feature to change the gesture. 
 ### Problem definition version 1.3
 
-     The gesture controlled lock  is designed in such a way that 
+  The gesture controlled lock  is designed in such a way that 
   it is linked with the mobile to get all the notifications.
   The design of the product is compact.   
   It has power backup,the door opens automatically
