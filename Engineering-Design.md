@@ -17,7 +17,7 @@
 |12|If the device reaches the maximum attempts ,do you want it to unlock through the app installed in the mobile?|  |
 |13|Do you prefer Bluetooth or Wi-Fi connection for connectivity?|   |
 |14|Do you  want to stop the device complete, Using the app ||
-|15|do you want a feature to change the gesture (password) using app ||
+|15|Do you want a feature to change the gesture (password) using app ||
 
 ### Client's objectives 
 |sl.no|Objectives|
