@@ -46,7 +46,7 @@
      1.The product allows certain number of attempts.
      2.The product is build within Rs.6000/-
      3.Installation of the device on the door/locker.
-
+      
 ### Problem definition version 1.2
        The gesture controlled lock is the device linked with the mobile to get all the notifications and is small in size(less space consumption).
         It has power backup and the door/locker opens automatically when the password is correct.It is for commercial use  build within rs.6000/- which is installed on the door.
