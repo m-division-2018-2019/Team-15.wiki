@@ -69,6 +69,7 @@
   3.The device allows only three attempts to the user to make gesture.
   4.If all the 3 gestures performed are wrong, the device stops receiving the gestures.
   5.Owner has a feature to stop the device receiving the gestures.
+
   6.Owner has a feature to change the gesture. 
 ### Problem definition version 1.3
 
