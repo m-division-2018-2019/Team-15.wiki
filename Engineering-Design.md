@@ -7,16 +7,17 @@
 |3|Do you need power backup?|   |  
 |4|How much space is available for product installation?| |
 |5|Is this for commercial or domestic use ?| constraints  |
-|6|what is the budget available?|  |
-|7|where you need the product to be installed?
+|6|what is the range of for the device to accept the gesture|  |
+|7|what is the budget available?|  |
+|8|where you need the product to be installed?
  |  |(on the surface,inside the surface, within the surface )| |
-|8|How many maximum attempts will user gets to enter the password? | Functions |
-|9|After the maximum attempts, do you need the device not to receive any gesture?||
-|10|Do you need notifications in your cell for every activity performed by the product?|  |
-|11|If the device reaches the maximum attempts ,do you want it to unlock through the app installed in the mobile?|  |
-|12|Do you prefer Bluetooth or Wi-Fi connection for connectivity?|   |
-|13|Do you  want to stop the device complete, Using the app ||
-|14|do you want a feature to change the gesture (password) using app ||
+|9|How many maximum attempts will user gets to enter the password? | Functions |
+|10|After the maximum attempts, do you need the device not to receive any gesture?||
+|11|Do you need notifications in your cell for every activity performed by the product?|  |
+|12|If the device reaches the maximum attempts ,do you want it to unlock through the app installed in the mobile?|  |
+|13|Do you prefer Bluetooth or Wi-Fi connection for connectivity?|   |
+|14|Do you  want to stop the device complete, Using the app ||
+|15|do you want a feature to change the gesture (password) using app ||
 
 ### Client's objectives 
 |sl.no|Objectives|
@@ -56,7 +57,8 @@
      1.The product allows only three attempts.
      2.The product is build within Rs.6000/-
      3.Installation of the device on the door/locker.
-     4.Dimensions are  15cm X 15cm x 12cm(compact)
+     4.Dimensions are  15cm X 15cm x 12cm(compact).
+     5.The device is able to receive the gesture within 1.5 feet away from the device.
     
 ### Problem definition version 1.2
 
@@ -64,7 +66,7 @@
   it is linked with the mobile to get all the notifications.
   The design of the product is compact.   
   It has power backup,the door opens automatically
-  when the password is correct.
+  when the gesture is correct.The device receives gesture within 1.5 feet away from the device.
   The dimensions of the product will be   15cm X 15cm x 12cm(compact)
   It is for commercial/domestic  use  build within rs.6000/- which is installed on the door.
 
@@ -90,6 +92,7 @@
   when the password is correct.
   The dimensions of the product will be   15cm X 15cm x 12cm(compact)
   It is for commercial/domestic  use  build within rs.6000/- which is installed on the door.
+  The device receives gesture within 1.5 feet away from the device.
   The mobile gets notification of all the activities performed by 
   the device and it stops receiving gesture if the user enters wrong password(gesture) for 3 trials.
   If the device is not working properly then we can unlock through the app installed in the mobile.
