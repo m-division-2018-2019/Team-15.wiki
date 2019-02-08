@@ -3,11 +3,11 @@
 |sl.no|Questions such as|This question helps to design to|
 |-----|------------|---------------------------------|
 |1|Do you want the device to be linked with the mobile?|client's objectives   |
-|2|Do you want it to perform's the task assigned when the password is correct|     |
+|2|Do you want it to perform's the task assigned when the password is correct?|     |
 |3|Do you need power backup?|   |  
 |4|How much space is available for product installation?| |
 |5|Is this for commercial or domestic use ?| constraints  |
-|6|what is the range of for the device to accept the gesture|  |
+|6|what is the range of for the device to accept the gesture?|  |
 |7|what is the budget available?|  |
 |8|where you need the product to be installed?
  |  |(on the surface,inside the surface, within the surface )| |
@@ -16,8 +16,8 @@
 |11|Do you need notifications in your cell for every activity performed by the product?|  |
 |12|If the device reaches the maximum attempts ,do you want it to unlock through the app installed in the mobile?|  |
 |13|Do you prefer Bluetooth or Wi-Fi connection for connectivity?|   |
-|14|Do you  want to stop the device complete, Using the app ||
-|15|Do you want a feature to change the gesture (password) using app ||
+|14|Do you  want to stop the device complete, using the app? ||
+|15|Do you want a feature to change the gesture (password) using app? ||
 
 ### Client's objectives 
 |sl.no|Objectives|
