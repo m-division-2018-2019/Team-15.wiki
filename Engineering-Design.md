@@ -90,4 +90,4 @@
   The mobile gets notification of all the activities performed by 
   the device and it stops receiving gesture if the user enters wrong password(gesture) for 3 trials.
   If the device is not working properly then we can unlock through the app installed in the mobile.
-  Owner has a feature to stop the device receiving the gesture ,and also gesture can be changed.
+  Owner has a feature to stop the device receiving the gesture and also gesture can be changed.
