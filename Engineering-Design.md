@@ -43,13 +43,20 @@
         The gesture controlled lock is linked with the mobile to get all the notifications and is small in size(less space consumption).
         It has power backup and the door opens automatically when the password is correct.
 ## Identification of constraints
-     1.The product allows certain number of attempts.
+     1.The product allows only three attempts.
      2.The product is build within Rs.6000/-
      3.Installation of the device on the door/locker.
       
 ### Problem definition version 1.2
        The gesture controlled lock is the device linked with the mobile to get all the notifications and is small in size(less space consumption).
         It has power backup and the door/locker opens automatically when the password is correct.It is for commercial use  build within rs.6000/- which is installed on the door.
+
+## Functions
+  1.The device opens and closes the door automatically.
+  2.The notifications pops on the screen of the mobile for every activity of the device.
+  3.The device allows only three attempts to the user to make gesture.
+  4.If all the gestures performed are wrong, the device stops receiving the gestures.
+  5.Ower has a feature to stop the device receiving the gestures.
 
 ### Problem definition version 1.3
          The gesture controlled lock is the device linked with the mobile to get all the notifications and is small in size(less space consumption).
