@@ -6,5 +6,5 @@
 |----|----|
 |1.Data (Gesture)|Display notifications|
 |2.Power supply| Light signal|
-|3.Command through app(wi-fi)|Unlocking of lock|
+|3.Command through app(wi-fi)|Unlocking of door|
 |4. |Opening and closing of door|
