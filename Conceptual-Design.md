@@ -8,3 +8,4 @@
 |2.Power supply| Light signal|
 |3.Command through app(wi-fi)|Unlocking of door|
 |4. |Opening and closing of door|
+## Functions of the system
