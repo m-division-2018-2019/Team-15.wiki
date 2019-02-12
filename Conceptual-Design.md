@@ -23,3 +23,5 @@
 
 5.user can have a feature to stop the device receiving the gestures.
 
+![](https://github.com/m-division-2018-2019/Team-15/blob/master/Screenshot%20(5).png)
+
