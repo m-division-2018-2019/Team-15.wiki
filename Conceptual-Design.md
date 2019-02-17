@@ -34,4 +34,5 @@
 |-----------|-------|----|----|--------|
 |1.Automatic opening and closing of door| Horizontal lock mechanism| Transfusion of linear displacement| Linkage of linear lock|Centering chuck|
 |2.Notifications| Via msg| Via App| Via website| Via blurgar|
-|3.Activation| Via msg| Via App| Via website| Via blurgar|
+|3.Activation| Via msg| Via App| Via website| Via switch|
+|4.gesture|via hand gesture|via app|via website|-|
