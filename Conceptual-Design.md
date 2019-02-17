@@ -32,4 +32,6 @@
 ## Task 2.4: Complete the morphological chart by exploring the other alternative means of achieving the functions
 |Functions|Mean1|Mean2|Mean3|Mean4|
 |-----------|-------|----|----|--------|
-|1.
+|1.Automatic opening and closing of door| Horizontal lock mechanism| Transfusion of linear displacement| Linkage of linear lock|Centering chuck|
+|2.Notifications| Via msg| Via App| Via website| Via blurgar|
+|3.Activation| Via msg| Via App| Via website| Via blurgar|
