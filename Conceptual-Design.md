@@ -25,4 +25,11 @@
 
 ![](https://github.com/m-division-2018-2019/Team-15/blob/master/Screenshot%20(5).png)
 
+## 2.3.2 Write the glass box representation of the system in terms of functional blocks (requirements in the system with respect to useer actions)
+
 ![](https://github.com/m-division-2018-2019/Team-15/blob/master/Screenshot%20(8).png)
+
+## Task 2.4: Complete the morphological chart by exploring the other alternative means of achieving the functions
+|Functions|Mean1|Mean2|Mean3|Mean4|
+|-----------|-------|----|----|--------|
+|1.
