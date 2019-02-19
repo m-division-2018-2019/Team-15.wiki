@@ -1,3 +1,14 @@
+|Objectives|weightage|
+|----|----|
+|App operated| 10|
+|Automatic opening and closing| 9 |
+|Power backup| 8|
+|Safety| 9|
+|portability|7|
+|Compact Model|8 | 
+|Cost| 8|
+
+
 # PUGH Chart
 |Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |-----|---|-----|---|-----|---|
