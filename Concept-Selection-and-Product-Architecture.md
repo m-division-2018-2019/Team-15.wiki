@@ -25,6 +25,8 @@
 |- Score| |0|-22|-8 |0 | 
 |Total| | 79|-4|25 |0 |0 |
 
+### The best concept selected is **Design Idea 1**
+
 # Justification
 ## Design Idea 1
 |Objective|Score Given |Justification|
