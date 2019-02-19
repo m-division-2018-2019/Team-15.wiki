@@ -29,7 +29,7 @@
 
 ## Design3
 
-1.It uses Linkage of linear lock
+1.It uses linear lock mechanism 
 
 2.It displays notification via website
 
