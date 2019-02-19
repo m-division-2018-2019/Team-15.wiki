@@ -27,40 +27,34 @@
 ## Design Idea 1
 |Objective|Score Given |Justification|
 |----|-----|----|
-|App operated| ++|The design 1 has App operation compared to other design which do not have. |
+|App operated| ++|The design 1 has App operation compared to datum . |
 |Automatic opening and closing|++ |As the mechanism of the deign 1 is very elegant & trust worthy when compared to datum  |
-|Power backup|0 |All the modal have the same power backup |
-|Safety| ++|As this is a liner modal design it is safer when compared to other datum  |
+|Power backup|0 |All the model have the same power backup |
+|Safety| ++|As this is a liner modal design it is safer when compared to  datum  |
 |Portability| +|The installation and carrying of the setup is easier than compared to datum |
 |Compact Model| + |The model is compact when compared to datum  |
 |Cost| + |The model is cheaper when compared to datum |
 ## Design Idea 2
 |Objective|Score Given |Justification|
 |----|-----|----|
-|App operated| | |
-|Automatic opening and closing| | |
-|Power backup| | |
-|Safety| | |
-|Portability| | |
-|Compact Model| | |
-|Cost| | |
+|App operated|0 |The design 2 do not have  App operation as datum   |
+|Automatic opening and closing|+ |As the mechanism of the deign 2 is much easier when compared to datum  |
+|Power backup| 0|All the model have the same power backup |
+|Safety| +|As this is a horizontal  design it is safer when compared to  datum |
+|Portability|- |The installation and carrying of the setup is difficult than compared to datum |
+|Compact Model| -| The model is not compact when compared to datum|
+|Cost| 0|The cost of the model is approximately same when compared to datum  |
 ## Design Idea 3
 |Objective|Score Given |Justification|
 |----|-----|----|
-|App operated| | |
-|Automatic opening and closing| | |
-|Power backup| | |
-|Safety| | |
-|Portability| | |
-|Compact Model| | |
-|Cost| | |
+|App operated| 0|The design 3 do not have  App operation as datum |
+|Automatic opening and closing| +|As the mechanism of the deign 3 is much easier when compared to datum  |
+|Power backup| 0|All the model have the same power backup |
+|Safety| +|As this worm linear lock it is safer when compared to  datum  |
+|Portability|+ |The installation and carrying of the setup is easier than compared to datum |
+|Compact Model|+|The model is compact when compared to datum |
+|Cost| -|The model is expensive when compared to datum as  |
 ## Design Idea 4
-|Objective|Justification|
-|----|----|
-|App operated| 
-|Automatic opening and closing| 
-|Power backup| 
-|Safety| 
-|Portability| 
-|Compact Model| 
-|Cost| 
+|Justification|
+|----|
+|we have consider the design 4 as the datum because the properties of this design lies between all other designs|
