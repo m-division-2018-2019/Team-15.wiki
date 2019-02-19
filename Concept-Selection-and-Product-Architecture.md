@@ -56,7 +56,7 @@
 ## Design Idea 4
 |Objective|Justification|
 |----|----|
-|App operated| | 
+|App operated| 
 |Automatic opening and closing| 
 |Power backup| 
 |Safety| 
