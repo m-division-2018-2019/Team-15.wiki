@@ -61,4 +61,4 @@
 ## Design Idea 4
 |Justification|
 |----|
-|we have consider the design 4 as the datum because the properties of this design lies between all other designs|
+|We have consider the design 4 as the datum because the properties of this design lies between all other designs|
