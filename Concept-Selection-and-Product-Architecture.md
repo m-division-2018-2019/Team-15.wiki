@@ -19,9 +19,9 @@
 |Portability|7 |+ |-| +|Datum |
 |Compact Model|8 |+|- |+ |Datum |
 |Cost| 8| +|0|-|Datum |
-|+ Score| |61| 26| | | 
-|- Score| |0|-35 | | | 
-|Total| | 61|-9| | | |
+|+ Score| |79| 18|33 |0 | 
+|- Score| |0|-22|-8 |0 | 
+|Total| | 79|-4|25 |0 |0 |
 
 # Justification
 ## Design Idea 1
