@@ -22,4 +22,44 @@
 |+ Score| | | | | |
 |- Score| | | | | |
 |Total| | | | | |
-# 
+# Justification
+## Design Idea 1
+|Objective|Score Given |Justification|
+|----|-----|----|
+|App operated| | |
+|Automatic opening and closing| | |
+|Power backup| | |
+|Safety| | |
+|Portability| | |
+|Compact Model| | |
+|Cost| | |
+## Design Idea 2
+|Objective|Score Given |Justification|
+|----|-----|----|
+|App operated| | |
+|Automatic opening and closing| | |
+|Power backup| | |
+|Safety| | |
+|Portability| | |
+|Compact Model| | |
+|Cost| | |
+## Design Idea 3
+|Objective|Score Given |Justification|
+|----|-----|----|
+|App operated| | |
+|Automatic opening and closing| | |
+|Power backup| | |
+|Safety| | |
+|Portability| | |
+|Compact Model| | |
+|Cost| | |
+## Design Idea 4
+|Objective|Justification|
+|----|----|
+|App operated| | 
+|Automatic opening and closing| 
+|Power backup| 
+|Safety| 
+|Portability| 
+|Compact Model| 
+|Cost| 
