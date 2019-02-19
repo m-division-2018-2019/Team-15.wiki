@@ -33,6 +33,6 @@
 |Functions|Mean1|Mean2|Mean3|Mean4|
 |-----------|-------|----|----|--------|
 |1.Automatic opening and closing of door| Horizontal lock mechanism ![](https://github.com/m-division-2018-2019/Team-15/blob/master/horizontal%20moment..png)| Transfusion of linear displacement ![](https://github.com/m-division-2018-2019/Team-15/blob/master/linear%20displacement.png)| Linkage of linear lock|Centering chuck ![](https://github.com/m-division-2018-2019/Team-15/blob/master/center%20chuck.png)|
-|2.Notifications| Via msg| Via App| Via website| Via blurgar|
+|2.Notifications| Via msg| Via App| Via website| Via blurgar alarm|
 |3.Activation| Via msg| Via App| Via website| Via switch|
 |4.gesture|via hand gesture|via app|via website|-|
