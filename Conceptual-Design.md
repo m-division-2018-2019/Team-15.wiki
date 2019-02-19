@@ -7,7 +7,7 @@
 |1.Data (Gesture)|Display notifications|
 |2.Power supply| Light signal|
 |3.Command through app(wi-fi)|Unlocking of door|
-|4. |Opening and closing of door|
+| |Opening and closing of door|
 
 ![](https://github.com/m-division-2018-2019/Team-15/blob/master/expo%20black%20box%202.png)
 
