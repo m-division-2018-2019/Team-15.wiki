@@ -74,7 +74,8 @@
 
 ### Processing
 1.It compares the received gesture with the standard gesture
-using** arduino board  **
+using **arduino** **board **
+
 2.If the gesture is correct it sends the information to **stepper motor** to open the door
 
 ### Moment of the door
