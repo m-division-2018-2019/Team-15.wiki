@@ -62,3 +62,21 @@
 |Justification|
 |----|
 |We have consider the design 4 as the datum because the properties of this design lies between all other designs|
+
+##  Clustering of sub-function and functions in to sub system in glass box
+
+![](https://github.com/m-division-2018-2019/Team-15/blob/master/Screenshot%20(13).png)
+
+## list of sub system
+
+### Receiving the gesture 
+1.Accepting the gesture using SparkFun APDS-9960
+
+### Processing
+1.It compares the received gesture with the standard gesture
+using arduino board  
+2.If the gesture is correct it sends the information to stepper motor to open the door
+
+### Moment of the door
+1.It receives the information from the arduino 
+2.Opens the door using the stepper motor
