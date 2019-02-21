@@ -101,19 +101,21 @@ using **arduino** board
 |Energy Interaction| | |
 |Material Interaction| | |
 |Spatial Interaction| | | 
+Explanation: 
 ### Sub System 2: Processing
 | | Sub system 1|Sub system 3|
 |----|----|---|
 |Energy Interaction| | |
 |Material Interaction| | |
-|Spatial Interaction| | | 
+|Spatial Interaction| | |
+Explanation: 
 ### Sub System 3: Movement of the door
 | | Sub system 1|Sub system 2|
 |----|----|---|
 |Energy Interaction| | |
 |Material Interaction| | |
 |Spatial Interaction| | | 
-
+Explanation:
 
 
 
