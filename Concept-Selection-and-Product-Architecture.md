@@ -112,7 +112,7 @@ using **arduino** board
 |Material Interaction|0 |0 |
 |Spatial Interaction| 1| 1|
 
-Explanation: 
+**Explanation: **
 ### Sub System 3: Movement of the door
 | | Sub system 1|Sub system 2|
 |----|----|---|
@@ -121,7 +121,8 @@ Explanation:
 |Material Interaction|0 |0 |
 |Spatial Interaction| 0| 1| 
 
-Explanation:
+Explanation:The movement of door is performed by receives signals from the processing unit in the form of data and then works accordingly. The main component of the movement of door is attached to the end of the processing unit. There is production of mechanical energy in the interaction between opening and closing of door and processing unit. The movement of the door sends data in the form of notification to the owner's mobile.
+
 
 
 
