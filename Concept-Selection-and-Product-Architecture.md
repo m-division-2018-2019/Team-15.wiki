@@ -82,3 +82,8 @@ using **arduino** board
 1.It receives the information from the **arduino** 
 
 2.Opens the door using the **stepper motor**
+### Component Hierarchy
+|Receiving the gesture|Processing |Movement of door|
+|----|-----|-----|
+|SparkFun APDS-9960|Arduino Mega 2560|Sepper Motor|
+
