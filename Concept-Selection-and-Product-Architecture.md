@@ -99,6 +99,7 @@ using **arduino** board
 | | Sub system 2|Sub system 3|
 |----|----|---|
 |Energy Interaction| | |
+|Data Interaction| | |
 |Material Interaction| | |
 |Spatial Interaction| | | 
 Explanation: 
@@ -106,6 +107,7 @@ Explanation:
 | | Sub system 1|Sub system 3|
 |----|----|---|
 |Energy Interaction| | |
+|Data Interaction| | |
 |Material Interaction| | |
 |Spatial Interaction| | |
 Explanation: 
@@ -113,6 +115,7 @@ Explanation:
 | | Sub system 1|Sub system 2|
 |----|----|---|
 |Energy Interaction| | |
+|Data Interaction| | |
 |Material Interaction| | |
 |Spatial Interaction| | | 
 Explanation:
