@@ -70,13 +70,14 @@
 ## list of sub system
 
 ### Receiving the gesture 
-1.Accepting the gesture using SparkFun APDS-9960
+1.Accepting the gesture using **SparkFun APDS-9960**
 
 ### Processing
 1.It compares the received gesture with the standard gesture
-using arduino board  
-2.If the gesture is correct it sends the information to stepper motor to open the door
+using** arduino board  **
+2.If the gesture is correct it sends the information to **stepper motor** to open the door
 
 ### Moment of the door
-1.It receives the information from the arduino 
-2.Opens the door using the stepper motor
+1.It receives the information from the **arduino** 
+
+2.Opens the door using the **stepper motor**
