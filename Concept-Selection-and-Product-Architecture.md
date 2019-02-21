@@ -78,7 +78,7 @@ using **arduino** board
 
 2.If the gesture is correct it sends the information to **stepper motor** to open the door
 
-### Moment of the door
+### Movement of the door
 1.It receives the information from the **arduino** 
 
 2.Opens the door using the **stepper motor**
@@ -86,4 +86,8 @@ using **arduino** board
 |Receiving the gesture|Processing |Movement of door|
 |----|-----|-----|
 |SparkFun APDS-9960|Arduino Mega 2560|Sepper Motor|
+
+
+
+  
 
