@@ -111,7 +111,7 @@ using **arduino** board
 |Material Interaction|0 |0 |
 |Spatial Interaction| 1| 1|
 
-**Explanation: **
+**Explanation:**
 ### Sub System 3: Movement of the door
 | | Sub system 1|Sub system 2|
 |----|----|---|
