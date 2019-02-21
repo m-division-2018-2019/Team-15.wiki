@@ -98,28 +98,28 @@ using **arduino** board
 ### Sub System 1: Receiving the gesture
 | | Sub system 2|Sub system 3|
 |----|----|---|
-|Energy Interaction| | |
-|Data Interaction| | |
-|Material Interaction| | |
-|Spatial Interaction| | | 
+|Energy Interaction|0 | 0|
+|Data Interaction| 1| 1|
+|Material Interaction|0 |0 |
+|Spatial Interaction| 1| 0| 
 
 Explanation: 
 ### Sub System 2: Processing
 | | Sub system 1|Sub system 3|
 |----|----|---|
-|Energy Interaction| | |
-|Data Interaction| | |
-|Material Interaction| | |
-|Spatial Interaction| | |
+|Energy Interaction| 0| 1|
+|Data Interaction| 1| 1|
+|Material Interaction|0 |0 |
+|Spatial Interaction| 1| 1|
 
 Explanation: 
 ### Sub System 3: Movement of the door
 | | Sub system 1|Sub system 2|
 |----|----|---|
-|Energy Interaction| | |
-|Data Interaction| | |
-|Material Interaction| | |
-|Spatial Interaction| | | 
+|Energy Interaction|0 | 1|
+|Data Interaction| 1| 1|
+|Material Interaction|0 |0 |
+|Spatial Interaction| 0| 1| 
 
 Explanation:
 
