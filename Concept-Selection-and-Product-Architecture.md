@@ -103,7 +103,7 @@ using **arduino** board
 |Material Interaction|0 |0 |
 |Spatial Interaction| 1| 0| 
 
-Explanation: 
+Explanation: The gesture controlled lock receives the data from the user through gesture and transmit it to Arduino mega 2650 and after transmitting the command ,it is further send to the stepper motor for the unlocking of door. 
 ### Sub System 2: Processing
 | | Sub system 1|Sub system 3|
 |----|----|---|
