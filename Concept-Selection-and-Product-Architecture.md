@@ -113,13 +113,6 @@ using **arduino** board
 |Energy Interaction| | |
 |Material Interaction| | |
 |Spatial Interaction| | | 
-### Sub System 1: Receiving the gesture
-| | Sub system 2|Sub system 3|
-|----|----|---|
-|Energy Interaction| | |
-|Material Interaction| | |
-|Spatial Interaction| | | 
-
 
 
 
