@@ -85,7 +85,7 @@ using **arduino** board
 ### Component Hierarchy
 |Receiving the gesture|Processing |Movement of door|
 |----|-----|-----|
-|SparkFun APDS-9960|Arduino Mega 2560|Sepper Motor|
+|SparkFun APDS-9960|Arduino Mega 2560|Stepper Motor|
 ### Interaction details:
 **Material Interactions**: Solids, Liquids and Gases that flow from one sub system to next.
 
