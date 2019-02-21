@@ -86,6 +86,41 @@ using **arduino** board
 |Receiving the gesture|Processing |Movement of door|
 |----|-----|-----|
 |SparkFun APDS-9960|Arduino Mega 2560|Sepper Motor|
+### Interaction details:
+**Material Interactions**: Solids, Liquids and Gases that flow from one sub system to next.
+
+**Energy Interactions**: Energies that must be transmitted or shielded between sub systems.
+
+**Data Interactions**: Signals(tactile,acoustic,electrical,visual,etc) that must be processed from one sub system to the next.
+
+**Spatial Interactions**: Geometrical dimensions, degree of freedom, tolerances and constraints that must be maintained between the sub systems.
+
+### Sub System 1: Receiving the gesture
+| | Sub system 2|Sub system 3|
+|----|----|---|
+|Energy Interaction| | |
+|Material Interaction| | |
+|Spatial Interaction| | | 
+### Sub System 2: Processing
+| | Sub system 1|Sub system 3|
+|----|----|---|
+|Energy Interaction| | |
+|Material Interaction| | |
+|Spatial Interaction| | | 
+### Sub System 3: Movement of the door
+| | Sub system 1|Sub system 2|
+|----|----|---|
+|Energy Interaction| | |
+|Material Interaction| | |
+|Spatial Interaction| | | 
+### Sub System 1: Receiving the gesture
+| | Sub system 2|Sub system 3|
+|----|----|---|
+|Energy Interaction| | |
+|Material Interaction| | |
+|Spatial Interaction| | | 
+
+
 
 
 
