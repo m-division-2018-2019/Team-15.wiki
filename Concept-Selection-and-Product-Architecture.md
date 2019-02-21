@@ -83,9 +83,8 @@ using **arduino** board
 
 2.Opens the door using the **stepper motor**
 ### Component Hierarchy
-|Receiving the gesture|Processing |Movement of door|
-|----|-----|-----|
-|SparkFun APDS-9960|Arduino Mega 2560|Stepper Motor|
+![](https://github.com/m-division-2018-2019/Team-15/blob/master/Components%20hierarchy.jpeg)
+
 ### Interaction details:
 **Material Interactions**: Solids, Liquids and Gases that flow from one sub system to next.
 
