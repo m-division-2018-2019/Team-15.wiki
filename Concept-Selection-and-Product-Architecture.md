@@ -65,7 +65,7 @@
 
 ##  Clustering of sub-function and functions in to sub system in glass box
 
-![](https://github.com/m-division-2018-2019/Team-15/blob/master/Screenshot%20(13).png)
+![](https://github.com/m-division-2018-2019/Team-15/blob/master/Screenshot%20(15).png)
 
 ## list of sub system
 
