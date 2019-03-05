@@ -69,19 +69,19 @@
 
 ## list of sub system
 
-### Receiving the gesture 
+### Receiving unit
 1.Accepting the gesture using **SparkFun APDS-9960**
 
-### Processing
+### Processing unit 
 1.It compares the received gesture with the standard gesture
-using **arduino** board
 
-2.If the gesture is correct it sends the information to **stepper motor** to open the door
 
-### Movement of the door
+2.If the gesture is correct it sends the information  to open the door
+
+### Mechanical unit 
 1.It receives the information from the **arduino** 
 
-2.Opens the door using the **stepper motor**
+2.opening of door and closing of the door.
 ### Component Hierarchy
 ![](https://github.com/m-division-2018-2019/Team-15/blob/master/Components%20hierarchy.jpeg)
 
