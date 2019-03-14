@@ -11,6 +11,6 @@
 |8.  |  ESP8266-01-Wifi Module| plastic and chip  |Connects the device to the mobile | 1 |  |
 |9.  |Electrolytic capacitor-1µF/50v| Two metal plates and insulating material  | For voltage filtering  | 1 |  |
 |10. |Capacitor ceramic 100nF|ceramic and metal layer  |used as dielectric  |1  | |
-|11. |Logic level converter| plastic and metals |voltage regulator(step ups and step downs  | 1 |  |
+|11. |Logic level converter| plastic and metals |voltage regulator(step ups and step downs) | 1 |  |
 ## Circuit Diagram
 ![](https://github.com/m-division-2018-2019/Team-15/blob/master/Screenshot%20(8).png)
