@@ -1,5 +1,6 @@
 #Sub system  
 ![](https://github.com/m-division-2018-2019/Team-15/blob/master/Screenshot%20(23).png)
+![](https://github.com/m-division-2018-2019/Team-15/blob/master/Screenshot%20(25).png)
 ## Bill of Materials(BOM)
 |SI. No|Parts Name|Material with which the part is made up of|Description about part|Quantity required|Fabrication Process|
 |---|---|---|---|---|---|
