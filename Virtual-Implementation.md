@@ -12,7 +12,7 @@
 |---|---|---|---|---|
 |1.  | SparkFun APDS-9960 |Carbon ceramic composite and piezoelectric ceramics  |Measure the heat of an object as well as detect the motion  | 1 |  |
 |2.  | Jumper wires | Plastic,copper and tin plated wires | Connecting wires | 15 |  |
-|3.  | Micro controller | Arduino Mega 2560 |  Controls the device| 1 |  |
+|3.  | Micro controller | Arduino UNO|  Controls the device| 1 |  |
 |4.  | LED's | Semiconductors like GaAs , GaP | Emits light when activated | 2 |  |
 |5.  |Servo Motor  | Stainless Steel & Silicon  | to rotate in differnt phases | 1 |  |
 |6.  | Battery | Contains Zn, MnO2 ions  | Provide Power supply to device | 1 |  |
