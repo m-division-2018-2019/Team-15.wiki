@@ -1,13 +1,15 @@
 ## Sub system  
+### Lock Mechanism
 ![](https://github.com/m-division-2018-2019/Team-15/blob/master/Screenshot%20(23).png)
-Lock Mechanism
+  ###  Ardiuno and sensor box
 ![](https://github.com/m-division-2018-2019/Team-15/blob/master/Screenshot%20(25).png)
-Ardiuno and sensor box
+### Overall view
 ![](https://github.com/m-division-2018-2019/Team-15/blob/master/Screenshot%20(24).png)
-Overall view
+
+![](https://github.com/m-division-2018-2019/Team-15/blob/master/Storyboard1.wmv)
 ## Bill of Materials(BOM)
-|SI. No|Parts Name|Material with which the part is made up of|Description about part|Quantity required|Fabrication Process|
-|---|---|---|---|---|---|
+|SI. No|Parts Name|Material with which the part is made up of|Description about part|Quantity required|
+|---|---|---|---|---|
 |1.  | SparkFun APDS-9960 |Carbon ceramic composite and piezoelectric ceramics  |Measure the heat of an object as well as detect the motion  | 1 |  |
 |2.  | Jumper wires | Plastic,copper and tin plated wires | Connecting wires | 15 |  |
 |3.  | Micro controller | Arduino UNO |  Controls the device| 1 |  |
