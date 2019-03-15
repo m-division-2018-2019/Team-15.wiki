@@ -16,11 +16,10 @@
 |4.  | LED's | Semiconductors like GaAs , GaP | Emits light when activated | 2 |  |
 |5.  |Servo Motor  | Stainless Steel & Silicon  | to rotate in differnt phases | 1 |  |
 |6.  | Battery | Contains Zn, MnO2 ions  | Provide Power supply to device | 1 |  |
-|7.  | Switch Button | Bakelite(Hard plastic)  | To start or stop the device | 1 |  |
-|8.  |  ESP8266-01-Wifi Module| plastic and chip  |Connects the device to the mobile | 1 |  |
-|9.  |Electrolytic capacitor-1µF/50v| Two metal plates and insulating material  | For voltage filtering  | 1 |  |
-|10. |Capacitor ceramic 100nF|ceramic and metal layer  |used as dielectric  |1  | |
-|11. |Logic level converter| plastic and metals |voltage regulator(step ups and step downs) | 2|  |
+|7.  |  ESP8266-01-Wifi Module| plastic and chip  |Connects the device to the mobile | 1 |  |
+|8.  |Electrolytic capacitor-1µF/50v| Two metal plates and insulating material  | For voltage filtering  | 1 |  |
+|9. |Capacitor ceramic 100nF|ceramic and metal layer  |used as dielectric  |1  | |
+|10. |Logic level converter| plastic and metals |voltage regulator(step ups and step downs) | 2|  |
 ## Circuit Diagram
 ![](https://github.com/m-division-2018-2019/Team-15/blob/master/Screenshot%20(8).png)
 ## Flow Chart
