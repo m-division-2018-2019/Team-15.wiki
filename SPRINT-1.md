@@ -8,7 +8,8 @@ This sprint has data interaction and spatial interaction.The gesture controlled 
 #include <SparkFun_APDS9960.h>
 
 // Pins
-#define APDS9960_INT    2 // Needs to be an interrupt pin
+#define APDS9960_INT   
+ 2 // Needs to be an interrupt pin
 
 // Constants
 
@@ -33,63 +34,29 @@ void setup() {
   attachInterrupt(0, interruptRoutine, FALLING);
 
   // Initialize APDS-9960 (configure I2C and initial values)
-  if ( apds.init() ) {
+  if ( apds.init() )
+ {
     Serial.println(F("APDS-9960 initialization complete"));
-  } else {
+  } 
+else {
     Serial.println(F("Something went wrong during APDS-9960 init!"));
   }
 
   // Robojax Video Tutorial
   // Start running the APDS-9960 gesture sensor engine
-  if ( apds.enableGestureSensor(true) ) {
+  if ( apds.enableGestureSensor(true) ) 
+{
     Serial.println(F("Gesture sensor is now running"));
-  } else {
+  } 
+else
+ {
     Serial.println(F("Something went wrong during gesture sensor init!"));
   }
 }
 
-void loop() {
-  if( isr_flag == 1 ) {
-    detachInterrupt(0);
-    handleGesture();
-    isr_flag = 0;
-    attachInterrupt(0, interruptRoutine, FALLING);
-    // Robojax Video Tutorial
-  }
-}
-
-void interruptRoutine() {
-  isr_flag = 1;
-}
-
-void handleGesture() {
-    if ( apds.isGestureAvailable() ) {
-      // Robojax Video Tutorial
-    switch ( apds.readGesture() ) {
-      case DIR_UP:
-        Serial.println("UP");
-        break;
-      case DIR_DOWN:
-        Serial.println("DOWN");
-        break;
-      case DIR_LEFT:
-        Serial.println("LEFT");
-        // Robojax Video Tutorial
-        break;
-      case DIR_RIGHT:
-        Serial.println("RIGHT");
-        break;
-      case DIR_NEAR:
-        Serial.println("NEAR");
-        break;
-      case DIR_FAR:
-        Serial.println("FAR");
-        break;
-      default:
-        Serial.println("NONE");
-        // Robojax Video Tutorial
-    }
-  }
-}
-[7:31 PM, 3/27/2019] Tanay Bvb: https://codeload.github.com/sparkfun/APDS-9960_RGB_and_Gesture_Sensor/zip/master
 # BUILT SUB SYSTEM PHOTO
+VIRTUAL
+PHYSICAL
+
+Functionality Test Report
+The gesture made by the user is recived by the sparkfun APDS 9560.When the gesture is made from too far or too near to the sensor ,the sensor wont recieve the gesture and it asks user to regesture again.The gesture has to be made from 3 to 8 inches from the sparkfun APDS 9560.
