@@ -5,11 +5,12 @@
 There is data, energy and spatial interaction.It checks the input gesture with the standard gesture and the  command is further sent to the servo motor which further opens the door, if the gesture is correct. If the gesture is wrong ,it displays "wrong password" and ask user to input the correct gesture.
 
 # PROGRAM
-[6:50 PM, 3/27/2019] Tanay Bvb: #include <Wire.h>
+ #include <Wire.h>
 #include <SparkFun_APDS9960.h>
 
 // Pins
-#define APDS9960_INT    2 // Needs to be an interrupt pin
+#define APDS9960_INT    
+2 // Needs to be an interrupt pin
 
 // Constants
 
@@ -17,44 +18,70 @@ There is data, energy and spatial interaction.It checks the input gesture with t
 SparkFun_APDS9960 apds = SparkFun_APDS9960();
 int isr_flag = 0;
 
-void setup() {
+void setup() 
+{
 
   // Set interrupt pin as input
   // Robojax Video Tutorial
   pinMode(APDS9960_INT, INPUT);
 
   // Initialize Serial port
+
   Serial.begin(9600);
+
   Serial.println();
+
   Serial.println(F("--------------------------------"));
+
   Serial.println(F("SparkFun APDS-9960 - GestureTest"));
+
   Serial.println(F("--------------------------------"));
 
 
-void loop() {
-  if( isr_flag == 1 ) {
+void loop() 
+
+{
+ 
+ if( isr_flag == 1 ) 
+{
     detachInterrupt(0);
+
     handleGesture();
+
     isr_flag = 0;
+
     attachInterrupt(0, interruptRoutine, FALLING);
+
     // Robojax Video Tutorial
+
   }
+
 }
 
-void interruptRoutine() {
+void interruptRoutine() 
+{
   isr_flag = 1;
 }
 
-void handleGesture() {
-    if ( apds.isGestureAvailable() ) {
+void handleGesture() 
+{
+    if ( apds.isGestureAvailable() )
+ 
+{
       // Robojax Video Tutorial
-    switch ( apds.readGesture() ) {
+
+    switch ( apds.readGesture() ) 
+{
       case DIR_UP:
-        Serial.println("UP");
+     Serial.println("UP");
+
         break;
+
       case DIR_DOWN:
+
         Serial.println("DOWN");
-        break;
+        
+         break;
       case DIR_LEFT:
         Serial.println("LEFT");
         // Robojax Video Tutorial
