@@ -25,30 +25,45 @@ void setup() {
 
   // Initialize Serial port
   Serial.begin(9600);
+
   Serial.println();
+
   Serial.println(F("--------------------------------"));
+
   Serial.println(F("SparkFun APDS-9960 - GestureTest"));
+
   Serial.println(F("--------------------------------"));
   
   // Initialize interrupt service routine
   attachInterrupt(0, interruptRoutine, FALLING);
 
   // Initialize APDS-9960 (configure I2C and initial values)
+
   if ( apds.init() )
+
  {
     Serial.println(F("APDS-9960 initialization complete"));
-  } 
-else {
+  }
+ 
+else
+
+ {
     Serial.println(F("Something went wrong during APDS-9960 init!"));
   }
 
   // Robojax Video Tutorial
+
   // Start running the APDS-9960 gesture sensor engine
+
   if ( apds.enableGestureSensor(true) ) 
+
 {
     Serial.println(F("Gesture sensor is now running"));
-  } 
+
+  }
+ 
 else
+
  {
     Serial.println(F("Something went wrong during gesture sensor init!"));
   }
