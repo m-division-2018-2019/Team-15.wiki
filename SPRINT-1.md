@@ -1,10 +1,10 @@
 # FABRICATION PLAN
 Sparkfun APDS 9560 is connected with arduino using jumper wires and is mounted on the side of the cover which is made of foamboard.
 # INTERACTION ASPECTS DETAILS 
-This sprint has data interaction and spatial interaction.The gesture controlled lock recieves the data from the user through the gesture and transmit it to arduino UNO and after transmitting the command
+This sprint has data interaction and spatial interaction.The gesture controlled lock receives the data from the user through the gesture and transmit it to arduino UNO and after transmitting the command
 
 # PROGRAM
-[6:50 PM, 3/27/2019] Tanay Bvb: #include <Wire.h>
+ #include <Wire.h>
 #include <SparkFun_APDS9960.h>
 
 // Pins
@@ -42,13 +42,17 @@ void setup() {
   if ( apds.init() )
 
  {
+
     Serial.println(F("APDS-9960 initialization complete"));
+
   }
  
 else
 
  {
+
     Serial.println(F("Something went wrong during APDS-9960 init!"));
+
   }
 
   // Robojax Video Tutorial
@@ -58,6 +62,7 @@ else
   if ( apds.enableGestureSensor(true) ) 
 
 {
+
     Serial.println(F("Gesture sensor is now running"));
 
   }
@@ -66,7 +71,9 @@ else
 
  {
     Serial.println(F("Something went wrong during gesture sensor init!"));
+
   }
+
 }
 
 # BUILT SUB SYSTEM PHOTO
