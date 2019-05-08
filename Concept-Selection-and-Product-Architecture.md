@@ -2,7 +2,6 @@
 
 |Objectives|weightage|
 |----|----|
-
 |Automatic opening and closing| 9 |
 |Power backup| 8|
 |Safety| 9|
@@ -14,7 +13,6 @@
 # PUGH Chart
 |Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |-----|---|-----|---|-----|---|
-
 |Automatic opening and closing|9 |++ |+ | +|Datum |
 |Power backup| 8| 0| 0| 0|Datum |
 |Safety| 9| ++| +|+ |Datum |
@@ -31,7 +29,6 @@
 ## Design Idea 1
 |Objective|Score Given |Justification|
 |----|-----|----|
-
 |Automatic opening and closing|++ |As the mechanism of the deign 1 is very elegant & trust worthy when compared to datum  |
 |Power backup|0 |All the model have the same power backup |
 |Safety| ++|As this is a liner modal design it is safer when compared to  datum  |
@@ -41,7 +38,6 @@
 ## Design Idea 2
 |Objective|Score Given |Justification|
 |----|-----|----|
-
 |Automatic opening and closing|+ |As the mechanism of the deign 2 is much easier when compared to datum  |
 |Power backup| 0|All the model have the same power backup |
 |Safety| +|As this is a horizontal  design it is safer when compared to  datum |
@@ -51,7 +47,6 @@
 ## Design Idea 3
 |Objective|Score Given |Justification|
 |----|-----|----|
-
 |Automatic opening and closing| +|As the mechanism of the deign 3 is much easier when compared to datum  |
 |Power backup| 0|All the model have the same power backup |
 |Safety| +|As this worm linear lock it is safer when compared to  datum  |
