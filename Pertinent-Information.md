@@ -11,7 +11,7 @@
      Here is our project that senses the gesture made and unlocks the lock.
 
 ### Need Statement:
- Every human being has a common problem of forgetting things. One of them is forgetting keys and passwords. When the locker is locked and people forget where the keys are kept or when people forget the passwords of the locker, they fall in terrible problem.So we are here to present a Gesture Controlled Lock where the device identifies the gesture made and it unlocks.
+ Every human being has a common problem of forgetting things. One of them is forgetting keys and passwords. When the locker is locked and people forget where the keys are kept or when people forget the passwords of the locker, they fall in terrible problem.So we are here to present a Gesture Controlled Lock where the device identifies the gesture made and unlocks the lock.
 This technology even helps physically challenged people too.
 # Gesture Controlled Lock
 ### Existing solution 
