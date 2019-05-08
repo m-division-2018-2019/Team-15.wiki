@@ -2,33 +2,30 @@
 # Problem Definition
 |sl.no|Questions such as|This question helps to design to|
 |-----|------------|---------------------------------|
-|1|Do you want the device to be linked with the mobile?|client's objectives   |
+|1|How much space is available for product installation?|client's objectives |
 |2|Do you want it to perform's the task assigned when the password is correct?|     |
 |3|Do you need power backup?|   |  
-|4|How much space is available for product installation?| |
-|5|Is this for commercial or domestic use ?| constraints  |
-|6|what is the range of for the device to accept the gesture?|  |
-|7|what is the budget available?|  |
-|8|where you need the product to be installed?
+|4|Is this for commercial or domestic use ?| constraints  |
+|5|what is the range of for the device to accept the gesture?|  |
+|6|what is the budget available?|  |
+|7|where you need the product to be installed?
  |  |(on the surface,inside the surface, within the surface )| |
-|9|How many maximum attempts will user gets to enter the password? | Functions |
-|10|After the maximum attempts, do you need the device not to receive any gesture?||
+|8|How many maximum attempts will user gets to enter the password? | Functions |
+|9|After the maximum attempts, do you need the device not to receive any gesture?||
 
 ### Client's objectives 
 |sl.no|Objectives|
 |-----|----|
-|1|App operated|
-|2|Automatic opening/closing of the lock|
-|3|Power backup|
-|4|Small size|
+|1|Automatic opening/closing of the lock|
+|2|Power backup|
+|3|Small size|
 
 ### Prioritizing of design objectives
-|Objectives|App operated|Automatic opening/closing of the lock|Power backup|Small size|Total|
-|-------------|--------|------------|--------------|------------|--------------|
-|App operated|    **  |    1      |     1       |      1       |3|
-|Automatic opening/closing of the lock|     0   | **  |  0  |  0 |0|
-|Power backup|    0  |    1      |     **      |     0           |1|
-|Small size|     0   |     1   |       1         |    **     |2|
+|Objectives|Automatic opening/closing of the lock|Power backup|Small size|Total|
+|-------------|------------|--------------|------------|--------------|
+|Automatic opening/closing of the lock|     **  |  0  |  0 |0|
+|Power backup|     1      |     **      |     0           |1|
+|Small size|       1   |       1         |    **     |2|
 
 ### Rank of objectives in order of decreasing value of importance
  
