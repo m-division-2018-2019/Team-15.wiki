@@ -3,14 +3,9 @@
 1.It uses transfusion of linear displacement to open the door
 
 
-2.It displays notification via app
+2.It displays on the LCD
 
-
-
-3.The activation is controlled through app
-
- 
-4.It accept the hand gesture
+3.It accept the hand gesture
 
 ![](https://github.com/m-division-2018-2019/Team-15/blob/master/linear%20displacement%201.jpeg)
 
@@ -18,7 +13,7 @@
 
 1. It uses Horizontal lock mechanism 
 
-2. It displays notification via message
+2. It displays on the LCD
 
 3. The activation is controlled through switch
 
