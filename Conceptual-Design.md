@@ -1,12 +1,12 @@
 # Conceptual Design
 ## Task 2.1 : For the video shown, formulate the problem definition by listing objectives, constraints and functions.
-**Problem definition**: Design a gesture controlled lock, which user can control remotely and able to get all the notifications(activities of the device). And it has to be compact in nature with power backup and provide automatic door opening and closing feature based on the user's gesture, budget should be of Rs.6000/- . The device should receive gestures within 1.5 feet away from the device and allow only 3 attempts to the user. User can be able to change the gesture whenever required.
+**Problem definition**: Design a gesture controlled lock that has to be compact in nature with power backup and provide automatic door opening and closing feature based on the user's gesture, budget should be of Rs.6000/- . The device should receive gestures within 1.5 feet away from the device and allow only 3 attempts to the user. User can be able to change the gesture whenever required.
 ## Task 2.2 : List the inputs , outputs of the system and represent black box model
 | Input | Output |
 |----|----|
 |1.Data (Gesture)|Display notifications|
 |2.Power supply| Light signal|
-|⁹|Unlocking of door|
+||Unlocking of door|
 | |Opening and closing of door|
 
 ![](https://github.com/m-division-2018-2019/Team-15/blob/master/expo%20black%20box%202.png)
