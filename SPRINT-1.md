@@ -1,9 +1,9 @@
-# FABRICATION PLAN
+##  FABRICATION PLAN
 Sparkfun APDS 9560 is connected with arduino using jumper wires and is mounted on the side of the cover which is made of foamboard.
-# INTERACTION ASPECTS DETAILS 
+## INTERACTION ASPECTS DETAILS 
 This sprint has data interaction and spatial interaction.The gesture controlled lock receives the data from the user through the gesture and transmit it to arduino UNO and after transmitting the command
 
-# PROGRAM
+##  PROGRAM
  #include <Wire.h>
 #include <SparkFun_APDS9960.h>
 
@@ -76,9 +76,10 @@ else
 
 }
 
-# BUILT SUB SYSTEM PHOTO
+##  BUILT SUB SYSTEM PHOTO
 VIRTUAL
+
 PHYSICAL
 
-Functionality Test Report
+## Functionality Test Report
 The gesture made by the user is recived by the sparkfun APDS 9560.When the gesture is made from too far or too near to the sensor ,the sensor wont recieve the gesture and it asks user to regesture again.The gesture has to be made from 3 to 8 inches from the sparkfun APDS 9560.
