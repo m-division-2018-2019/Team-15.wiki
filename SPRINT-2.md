@@ -19,4 +19,5 @@ It has data ,spatial and energy interaction.It checks the input gesture with the
 
 
 #FUNCTIONALITY TEST REPORT
+
 The gesture made by the user is received by the spark-fun APDS 9960.When the gesture made by the user is correct the sensor proceeds the information and ,it shows "correct password"on the LCD otherwise it shows wrong password and shows to enter the correct gesture.
