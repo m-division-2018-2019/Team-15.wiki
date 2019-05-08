@@ -1,3 +1,4 @@
+# Sub-System Name-Processing
 ## FABRICATION PLAN
 The Spark Fun APDS 9960 and LCD are connected to arduino with the help of jumper wires and is mounted on the side of the cover which is made of foamboard  
 
