@@ -2,7 +2,7 @@
 
 |Objectives|weightage|
 |----|----|
-|App operated| 10|
+
 |Automatic opening and closing| 9 |
 |Power backup| 8|
 |Safety| 9|
@@ -14,7 +14,7 @@
 # PUGH Chart
 |Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |-----|---|-----|---|-----|---|
-|App operated| 10|++ |0|0|Datum |
+
 |Automatic opening and closing|9 |++ |+ | +|Datum |
 |Power backup| 8| 0| 0| 0|Datum |
 |Safety| 9| ++| +|+ |Datum |
@@ -31,7 +31,7 @@
 ## Design Idea 1
 |Objective|Score Given |Justification|
 |----|-----|----|
-|App operated| ++|The design 1 has App operation compared to datum . |
+
 |Automatic opening and closing|++ |As the mechanism of the deign 1 is very elegant & trust worthy when compared to datum  |
 |Power backup|0 |All the model have the same power backup |
 |Safety| ++|As this is a liner modal design it is safer when compared to  datum  |
@@ -41,7 +41,7 @@
 ## Design Idea 2
 |Objective|Score Given |Justification|
 |----|-----|----|
-|App operated|0 |The design 2 do not have  App operation as datum   |
+
 |Automatic opening and closing|+ |As the mechanism of the deign 2 is much easier when compared to datum  |
 |Power backup| 0|All the model have the same power backup |
 |Safety| +|As this is a horizontal  design it is safer when compared to  datum |
@@ -51,7 +51,7 @@
 ## Design Idea 3
 |Objective|Score Given |Justification|
 |----|-----|----|
-|App operated| 0|The design 3 do not have  App operation as datum |
+
 |Automatic opening and closing| +|As the mechanism of the deign 3 is much easier when compared to datum  |
 |Power backup| 0|All the model have the same power backup |
 |Safety| +|As this worm linear lock it is safer when compared to  datum  |
@@ -111,7 +111,7 @@
 |Material Interaction|0 |0 |
 |Spatial Interaction| 1| 1|
 
-**Explanation:** It checks the input gesture with the standard gesture and the command is further send to the stepper motor for the unlocking of door. 
+**Explanation:** It checks the input gesture with the standard gesture and the command is further send to the servo motor for the unlocking of door. 
 ### Sub System 3: Movement of the door
 | | Sub system 1|Sub system 2|
 |----|----|---|
@@ -120,8 +120,7 @@
 |Material Interaction|0 |0 |
 |Spatial Interaction| 0| 1| 
 
-**Explanation**:The movement of door is performed by receives signals from the processing unit in the form of data and then works accordingly. The main component of the movement of door is attached to the end of the processing unit. There is production of mechanical energy in the interaction between opening and closing of door and processing unit. The movement of the door sends data in the form of notification to the owner's mobile.
-
+**Explanation**:The movement of door is performed by receives signals from the processing unit in the form of data and then works accordingly. The main component of the movement of door is attached to the end of the processing unit. There is production of mechanical energy in the interaction between opening and closing of door and processing unit.
 
 
 
