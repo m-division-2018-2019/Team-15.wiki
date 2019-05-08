@@ -13,11 +13,6 @@
  |  |(on the surface,inside the surface, within the surface )| |
 |9|How many maximum attempts will user gets to enter the password? | Functions |
 |10|After the maximum attempts, do you need the device not to receive any gesture?||
-|11|Do you need notifications in your cell for every activity performed by the product?|  |
-|12|If the device reaches the maximum attempts ,do you want it to unlock through the app installed in the mobile?|  |
-|13|Do you prefer Bluetooth or Wi-Fi connection for connectivity?|   |
-|14|Do you  want to stop the device complete, using the app? ||
-|15|Do you want a feature to change the gesture (password) using app? ||
 
 ### Client's objectives 
 |sl.no|Objectives|
@@ -37,19 +32,18 @@
 
 ### Rank of objectives in order of decreasing value of importance
  
-     1. App operation is required to track the activities of the device.
+     
+     1. The product should be 15cm X 15cm X 12cm
 
-     2. The product should be 15cm X 15cm X 12cm
+     2. The product with a power backup.
 
-     3. The product with a power backup.
-
-     4. The lock opens automatically when the password is correct.
+     3. The lock opens automatically when the password is correct.
 
 ## Based on the information gathered through interaction with client, initial survey and completing 1.1 the problem definition is formulated as follows
 
 ### Problem definition version 1.1
 
-  Design a gesture controlled lock, which user can control remotely and able to get all the notifications(activities of the device). And it has to be  compact in nature with power backup 
+  Design a gesture controlled lock, that has to be  compact in nature with power backup 
   and provide automatic door opening and closing feature based on the user's gesture
 
 ## Identification of constraints
@@ -65,7 +59,7 @@
     
 ### Problem definition version 1.2
 
-  Design a gesture controlled lock, which user can control remotely and able to get all the notifications(activities of the device). And it has to be  compact in nature with power backup 
+  Design a gesture controlled lock, that has to be  compact in nature with power backup 
   and provide automatic door opening and closing feature based on the user's gesture, budget should be
    of Rs.6000/- . 
  
@@ -74,19 +68,18 @@
 
   1.The device opens and closes the door automatically based on gesture.
 
-  2.The notifications pops on the screen of the mobile for every activity of the device.
+  
+  2.The device allows only three attempts to the user to make gesture.
 
-  3.The device allows only three attempts to the user to make gesture.
+  3.User authentication
 
-  4.User authentication
-
-  5.user can  have a feature to stop the device receiving the gestures.
+  4.user can  have a feature to stop the device receiving the gestures.
 
    
 ### Problem definition version 1.3
 
-  Design a gesture controlled lock, which user can control remotely and able to get all the notifications(activities of the device). And it has to be  compact in nature with power backup 
+  Design a gesture controlled lock, that it has to be  compact in nature with power backup 
   and provide automatic door opening and closing feature based on the user's gesture, budget should be
    of Rs.6000/- .  The device should receive gestures within 1.5 feet away from the device  and allow only 3 
- attempts to the user. User can be able to change or can keep active or inactive with the help of the App.
+ attempts to the user. User can be able to change the gesture when required
  
