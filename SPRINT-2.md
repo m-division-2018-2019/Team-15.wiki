@@ -17,7 +17,12 @@ It has data ,spatial and energy interaction.It checks the input gesture with the
 
 # BUILT SUBSYSTEM PHOTO
 VIRTUAL
+
 ![](https://github.com/m-division-2018-2019/Team-15/blob/master/Screenshot%20(25).png)
+
+PHYSICAL
+
+![](https://github.com/m-division-2018-2019/Team-15/blob/master/IMG-20190508-WA0001.jpg)
 ### Overall view
 
 # FUNCTIONALITY TEST REPORT
