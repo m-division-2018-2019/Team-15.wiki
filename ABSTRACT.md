@@ -1,5 +1,5 @@
 ###  Problem identified
-Engineering Exploration is a very unique course where all the first year students not only get the practical knowledge but also various skills. Each team is provided with need statement, where we got "Gesture Controlled Robotics".
+Engineering Exploration is a very unique course where all the first year students not only get the practical knowledge but also various skills. Each team is provided with need statement, where in our case we recieved "Gesture Controlled Robotics".
 Gesture controlled robotics is technology where the product/project works through gesture made by the user. Our team decided to make a prototype of gesture controlled lock where the user inputs the gesture. if the gesture is correct, the lock unlocks else it doesn't.
 
 ###  Overview of the solution
