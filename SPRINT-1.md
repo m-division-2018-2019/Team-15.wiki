@@ -79,8 +79,11 @@ else
 ##  BUILT SUB SYSTEM PHOTO
 VIRTUAL
 
+![](https://github.com/m-division-2018-2019/Team-15/blob/master/Screenshot%20(25).png)
+
 PHYSICAL
+
 ![](https://github.com/m-division-2018-2019/Team-15/blob/master/IMG-20190508-WA0001.jpg)
 
-## Functionality Test Report
+##  Functionality Test Report
 The gesture made by the user is recived by the sparkfun APDS 9560.When the gesture is made from too far or too near to the sensor ,the sensor wont recieve the gesture and it asks user to regesture again.The gesture has to be made from 3 to 8 inches from the sparkfun APDS 9560.
