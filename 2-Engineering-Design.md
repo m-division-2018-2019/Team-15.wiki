@@ -69,17 +69,14 @@
   1.The device opens and closes the door automatically based on gesture.
 
   
-  2.The device allows only three attempts to the user to make gesture.
+  2.The device allows only no.of attempts to the user to make gesture.
 
-  3.User authentication
-
-  4.user can  have a feature to stop the device receiving the gestures.
+  3.user can  have a feature to stop the device receiving the gestures.
 
    
 ### Problem definition version 1.3
 
   Design a gesture controlled lock, that it has to be  compact in nature with power backup 
   and provide automatic door opening and closing feature based on the user's gesture, budget should be
-   of Rs.6000/- .  The device should receive gestures within 1.5 feet away from the device  and allow only 3 
- attempts to the user. User can be able to change the gesture when required
+   of Rs.6000/- .  The device should receive gestures within 1.5 feet away from the device.
  
