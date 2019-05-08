@@ -48,9 +48,11 @@ LCDClear();
 
 ## Built Sub System Photo
 
-## Virtual
+VIRTUAL
 ![](https://github.com/m-division-2018-2019/Team-15/blob/master/Screenshot%20(23).png)
 
-## Physical
+PHYSICAL
+
+![](https://github.com/m-division-2018-2019/Team-15/blob/master/IMG-20190508-WA0002.jpg)
 ## Functionality Test Report
 If the receive gesture is correct the servo is rotated 45 degree and the lock mechanism is open and the door is free to open .
