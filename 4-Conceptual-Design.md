@@ -17,9 +17,7 @@
 
 2.The device allows only three attempts to the user to make gesture.
 
-3.User authentication
-
-4.user can have a feature to stop the device receiving the gestures.
+3.user can have a feature to stop the device receiving the gestures.
 
 ![](https://github.com/m-division-2018-2019/Team-15/blob/master/Screenshot%20(5).png)
 
